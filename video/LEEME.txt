@@ -1,0 +1,4 @@
+Poné acá tus videos:
+- registro-prueba.mp4  (registro de la prueba beta en Burkina Faso, aparece en la sección Registro)
+- bultocam-vivo.mp4    (loop corto plano Bulto-Cam, reemplaza la transmisión simulada en la interrupción)
+Si no están, la página usa la simulación y un cartel.
